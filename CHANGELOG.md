@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Fixed
+- Format the count of email addresses found in an imported file with locale-aware number separators.
 - Subscribers: Format the number of subscribers to add with locale-aware number separators.
 
 ## [0.22.0] - 2026-12-28
