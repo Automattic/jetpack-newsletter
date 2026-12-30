@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Format the count of email addresses found in an imported file with locale-aware number separators.
+- Settings: Stop asking before leaving the page when the custom reply-to field only holds the address WordPress.com prefilled.
 - Subscribers: Format the number of subscribers to add with locale-aware number separators.
 
 ## [0.22.0] - 2026-12-28
