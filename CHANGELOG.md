@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Settings: Add a "Show who shared a post" toggle for WordPress.com Simple sites, behind a feature flag that is off by default.
+
 ### Changed
 - Settings: Match the custom reply-to card to the design: hint and placeholder for the address field, the confirmation notice under the field, and updated wording.
 - Settings: Show the subscription pop-up for commenters toggle on self-hosted sites when Comments is on.
