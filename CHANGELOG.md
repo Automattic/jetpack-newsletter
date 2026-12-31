@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Settings: Match the custom reply-to card to the design: hint and placeholder for the address field, the confirmation notice under the field, and updated wording.
+- Settings: Show the subscription pop-up for commenters toggle on self-hosted sites when Comments is on.
 
 ### Fixed
 - Format the count of email addresses found in an imported file with locale-aware number separators.
