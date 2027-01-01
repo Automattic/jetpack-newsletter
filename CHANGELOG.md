@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Action bar: Skip its subscribe panel when the comments subscribe box shows the result.
 - Format the count of email addresses found in an imported file with locale-aware number separators.
+- Prevent PHP errors by limiting direct access to files.
 - Settings: Stop asking before leaving the page when the custom reply-to field only holds the address WordPress.com prefilled.
 - Subscribers: Format the number of subscribers to add with locale-aware number separators.
 
