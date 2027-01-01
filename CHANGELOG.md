@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 - Settings: Show the subscription pop-up for commenters toggle on self-hosted sites when Comments is on.
 
 ### Fixed
+- Action bar: Skip its subscribe panel when the comments subscribe box shows the result.
 - Format the count of email addresses found in an imported file with locale-aware number separators.
 - Settings: Stop asking before leaving the page when the custom reply-to field only holds the address WordPress.com prefilled.
 - Subscribers: Format the number of subscribers to add with locale-aware number separators.
