@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Settings: Match the custom reply-to card to the design: hint and placeholder for the address field, the confirmation notice under the field, and updated wording.
 - Settings: Show the subscription pop-up for commenters toggle on self-hosted sites when Comments is on.
+- Update package dependencies.
 
 ### Fixed
 - Action bar: Skip its subscribe panel when the comments subscribe box shows the result.
