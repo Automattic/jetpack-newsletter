@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Settings: Match the custom reply-to card to the design: hint and placeholder for the address field, the confirmation notice under the field, and updated wording.
 - Settings: Show the subscription pop-up for commenters toggle on self-hosted sites when Comments is on.
+- Settings: Support the "Show who shared a post" toggle on WordPress.com Atomic sites, behind a feature flag that is off by default.
 - Update package dependencies.
 
 ### Fixed
